@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "demo_quickcash",
+      "front_man": "front_desk",
+      "aliases": [
+        "demo_quickcash",
+        "front_desk"
+      ],
+      "url": "demo_quickcash"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

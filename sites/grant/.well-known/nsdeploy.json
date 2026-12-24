@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "demo_support_grant",
+      "front_man": "front_desk",
+      "aliases": [
+        "demo_support_grant",
+        "front_desk"
+      ],
+      "url": "demo_support_grant"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "name": "Demo Merit Award",
+  "updated": "2026-12-24",
+  "expires": "2027-12-31",
+  "amountText": "₹20,000 (fictional)",
+  "rules": [
+    {
+      "field": "marks",
+      "op": "gte",
+      "value": 80
+    },
+    {
+      "field": "state",
+      "op": "eq",
+      "value": "Rajasthan"
+    }
+  ],
+  "data_requests": [],
+  "interest": {
+    "fields": [
+      "name",
+      "email",
+      "eligibility"
+    ]
+  }
+}

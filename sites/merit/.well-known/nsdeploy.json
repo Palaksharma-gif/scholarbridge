@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "demo_merit_award",
+      "front_man": "front_desk",
+      "aliases": [
+        "demo_merit_award",
+        "front_desk"
+      ],
+      "url": "demo_merit_award"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

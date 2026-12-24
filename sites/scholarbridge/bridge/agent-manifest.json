@@ -1,0 +1,10 @@
+{
+  "networks": [
+    {
+      "name": "scholarbridge"
+    }
+  ],
+  "actions": {
+    "version": 1
+  }
+}

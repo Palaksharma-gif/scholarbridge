@@ -1,0 +1,3 @@
+{ "name": "scholarbridge", "version": "0.1.0", "type": "module", "license": "Apache-2.0",
+  "scripts": { "build": "node configure.mjs", "start": "node run.mjs", "test": "node --test tests/core.test.mjs" },
+  "engines": { "node": ">=22" } }

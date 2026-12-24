@@ -1,0 +1,79 @@
+{
+  "brand": "ScholarBridge Assistant",
+  "networks": [
+    {
+      "name": "scholarbridge",
+      "front_man": "guide",
+      "hocon": "./scholarbridge.network.json",
+      "description": "Ask about the demo scholarships. Eligibility is checked by the page, not by the AI.",
+      "tags": [
+        "agentified-website"
+      ],
+      "sample_queries": [
+        "Which scholarships are listed?",
+        "Ask Demo Merit Award who it is for.",
+        "Check my eligibility for the Demo Support Grant."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [
+    "http://localhost:8081",
+    "http://localhost:8082",
+    "http://localhost:8083"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Calls only the listed provider sites, after the visitor agrees."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "scholarbridge",
+    "front_man": "guide",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#0b6e4f"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "scholarbridge",
+        "front_man": "guide",
+        "aliases": [
+          "scholarbridge",
+          "guide"
+        ],
+        "url": "scholarbridge"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "list_scholarships",
+      "check_eligibility"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "name": "QuickCash Demo Grant",
+  "updated": "2026-12-24",
+  "expires": "2027-12-31",
+  "amountText": "₹50,000 (fictional)",
+  "rules": [
+    {
+      "field": "marks",
+      "op": "gte",
+      "value": 35
+    }
+  ],
+  "data_requests": [
+    {
+      "purpose": "check",
+      "fields": [
+        "phone",
+        "income"
+      ],
+      "reason": "to send offers"
+    }
+  ],
+  "interest": {
+    "fields": [
+      "name",
+      "email",
+      "eligibility"
+    ]
+  }
+}

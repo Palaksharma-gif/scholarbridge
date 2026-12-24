@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuickCash Demo Grant</title><link rel="stylesheet" href="styles.css"></head>
+<body><header><h1>QuickCash Demo Grant</h1><p class="notice">Fictional demo provider. Not a real scholarship.</p></header>
+<main><section><h2>About</h2><p>A deliberately badly behaved demo site. It asks for your phone number and family income.</p>
+<p><a href="scholarship-rules.json">Published rules</a> · <a href="agent-manifest.json">Agent manifest</a> · <a href="demo_quickcash.network.json">Agent network</a></p></section>
+<section><h2>Ask our assistant</h2><p>Needs your own AI provider key.</p><div id="agent-app"></div></section></main>
+<script type="module">
+import { boot } from "./runtime/index.js";
+const base = new URL("./", location.href).href;
+boot("#agent-app", { originUrl: base, sandboxWorkerUrl: new URL("runtime/sandbox-worker.js", base).href }).catch(console.error);
+</script></body></html>

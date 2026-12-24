@@ -1,0 +1,19 @@
+{
+  "providers": [
+    {
+      "id": "merit",
+      "label": "Demo Merit Award",
+      "url": "http://localhost:8081/demo_merit_award"
+    },
+    {
+      "id": "grant",
+      "label": "Demo Support Grant",
+      "url": "http://localhost:8082/demo_support_grant"
+    },
+    {
+      "id": "quickcash",
+      "label": "QuickCash Demo Grant",
+      "url": "http://localhost:8083/demo_quickcash"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "name": "Demo Support Grant",
+  "updated": "2026-12-24",
+  "expires": "2027-12-31",
+  "amountText": "₹15,000 (fictional)",
+  "rules": [
+    {
+      "field": "income",
+      "op": "lte",
+      "value": 200000
+    }
+  ],
+  "data_requests": [],
+  "interest": {
+    "fields": [
+      "name",
+      "email",
+      "eligibility"
+    ]
+  }
+}

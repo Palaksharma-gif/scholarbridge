@@ -1,0 +1,64 @@
+{
+  "brand": "Demo Merit Award Assistant",
+  "networks": [
+    {
+      "name": "demo_merit_award",
+      "front_man": "front_desk",
+      "hocon": "./demo_merit_award.network.json",
+      "description": "Questions about Demo Merit Award, a fictional scholarship.",
+      "tags": [
+        "agentified-website"
+      ],
+      "sample_queries": [
+        "Who is Demo Merit Award for?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents only."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "demo_merit_award",
+    "front_man": "front_desk",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#0b6e4f"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "demo_merit_award",
+        "front_man": "front_desk",
+        "aliases": [
+          "demo_merit_award",
+          "front_desk"
+        ],
+        "url": "demo_merit_award"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  }
+}
