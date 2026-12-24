@@ -22,9 +22,9 @@
     "byok_router": "https://api.otari.ai/api/v1"
   },
   "allowed_peers": [
-    "http://localhost:8081",
-    "http://localhost:8082",
-    "http://localhost:8083"
+    "https://incandescent-stardust-40e03d.netlify.app",
+    "https://euphonious-blini-73e77a.netlify.app",
+    "https://glistening-lebkuchen-5866e2.netlify.app"
   ],
   "peer_policy": {
     "mode": "closed",

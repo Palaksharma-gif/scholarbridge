@@ -4,7 +4,7 @@
 <p class="notice">Fictional provider. This page shows what arrived and stores nothing.</p></section></main>
 <script type="module">
 // Accept messages only from ScholarBridge's exact origin.
-const SENDER = "http://127.0.0.1:8080";
+const SENDER = "https://keen-croquembouche-354936.netlify.app";
 addEventListener("message", (event) => {
   if (event.origin !== SENDER || event.source !== window.opener || event.data?.type !== "sb-interest") return;
   const list = document.querySelector("#got");

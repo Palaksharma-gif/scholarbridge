@@ -3,17 +3,17 @@
     {
       "id": "merit",
       "label": "Demo Merit Award",
-      "url": "http://localhost:8081/demo_merit_award"
+      "url": "https://incandescent-stardust-40e03d.netlify.app/demo_merit_award"
     },
     {
       "id": "grant",
       "label": "Demo Support Grant",
-      "url": "http://localhost:8082/demo_support_grant"
+      "url": "https://euphonious-blini-73e77a.netlify.app/demo_support_grant"
     },
     {
       "id": "quickcash",
       "label": "QuickCash Demo Grant",
-      "url": "http://localhost:8083/demo_quickcash"
+      "url": "https://glistening-lebkuchen-5866e2.netlify.app/demo_quickcash"
     }
   ]
 }

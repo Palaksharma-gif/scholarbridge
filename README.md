@@ -4,6 +4,13 @@ A prototype open agentic website. A student's browser loads each scholarship pro
 agents and rules, checks eligibility on the student's own device, and keeps a receipt of
 every request and disclosure. All providers, scholarships and students are fictional.
 
+## Live demo
+
+- ScholarBridge: https://keen-croquembouche-354936.netlify.app
+- Demo Merit Award: https://incandescent-stardust-40e03d.netlify.app
+- Demo Support Grant: https://euphonious-blini-73e77a.netlify.app
+- QuickCash Demo Grant (rogue): https://glistening-lebkuchen-5866e2.netlify.app
+
 ## Run it on your computer (needs Node.js 22+)
 
     node run.mjs
